@@ -33,7 +33,7 @@ phases:
       - echo $BUILD_MODE
       - echo "TESTENV1:"
       - echo $TESTENV1
-      - ecch #{BuildVariables.exampleVariableName}
+      - ecch ${exampleVariableName}
       - echo Build started on `date`
       - echo Compiling the Node.js code
       - chmod +x ./_script/codebuild-clone.sh
