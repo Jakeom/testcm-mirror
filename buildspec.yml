@@ -35,6 +35,7 @@ phases:
       - echo "TESTENV1:"
       - echo $TESTENV1
       - echo $exampleVariableName
+      - echo #{BuildVariables.EnvVar}
       - echo Build started on `date`
       - echo Compiling the Node.js code
       - chmod +x ./_script/codebuild-clone.sh
