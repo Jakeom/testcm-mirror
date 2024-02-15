@@ -5,6 +5,8 @@ env:
   variables:
     BUILD_MODE: default
     TESTENV1: dist-default
+  exported-variables:
+    - exampleVariableName
     
 batch:
   fast-fail: false
