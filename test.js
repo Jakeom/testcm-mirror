@@ -4,5 +4,5 @@
 //test.string(str).startsWith('Hello');
 //if (test.string(str).startsWith('Hello')) {
 //  console.log('Passed');
-//}   main2 test
+//}   main2 test   main22222
 /*********************************** ㅁㄴㅇㄹㅁㄴㅇㄹㅁㄴㅇㄹ/
