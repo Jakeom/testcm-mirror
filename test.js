@@ -5,4 +5,3 @@
 //if (test.string(str).startsWith('Hello')) {
 //  console.log('Passed');
 /*********************************** ㅁㄴㅇㄹㅁㄴㅇㄹㅁㄴㅇㄹ/
-adsasdf
