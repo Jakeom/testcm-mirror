@@ -4,5 +4,4 @@
 //test.string(str).startsWith('Hello');
 //if (test.string(str).startsWith('Hello')) {
 //  console.log('Passed');
-//}ddd   main D dadf
-/*********************************** ㅁㄴㅇㄹㅁㄴㅇㄹㅁㄴㅇㄹ/
+/*********************************** ㅁㄴㅇㄹㅁㄴㅇㄹㅁㄴㅇㄹ/adsfasdfdfaaaaddd
