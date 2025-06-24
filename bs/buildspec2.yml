@@ -8,3 +8,4 @@ phases:
       - echo $BUILD_MODE
       - echo "TESTENV1:"
       - echo $TESTENV1
+      - echo 1
