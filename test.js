@@ -2,6 +2,6 @@
 //var test = require('unit.js');
 //test.string(str).startsWith('Hello');
 //if (test.string(str).startsWith('Hello')) {
-//  console.log('Passed');
+asdfasdf//  console.log('Passed');
 /*********************************** ㅁㄴㅇㄹㅁㄴㅇㄹㅁㄴㅇㄹ/adsfasdfdfaaaaddddddddee
 adsfasdfasdfasdfasdf
